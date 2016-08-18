@@ -1,0 +1,1 @@
+The firmware can send data to multiple custom HTTP Locations. Text replacements are performed according to the [Placeholders](https://github.com/vlast3k/vESPrino/wiki/Placeholders) page. Each line in the Custom HTTP Configuration represents one HTTP GET request made to this service

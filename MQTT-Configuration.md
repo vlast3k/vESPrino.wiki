@@ -6,6 +6,7 @@ In the messages section each line represents a separate message to be sent. The 
     <topic_a>:<message_1>
     <topic_a>:<message_2>
     <topic_b>:<message_3>
+
     e.g.:
     data/temp:%TEMP%
     domoticz/in:{key:"%TEMP%", key2: "%HUM%"}

@@ -7,7 +7,7 @@ ht<span>tp://</span>api.thingspeak.com/update?key=**[KEY]**&field1=**%CO2%**&fie
 * %CO2%, %TEMP%, %...% - See [Placeholders](Placeholders)
 
 ## [OpenHAB](http://www.openhab.org/)
-Integration with OpenHAB can be done via the [OpenGAB MQTT Binding](https://github.com/openhab/openhab/wiki/MQTT-Binding). For MQTT details for vESPrino see [MQTT-Configuration](MQTT-Configuration).
+Integration with OpenHAB can be done via the [OpenHAB MQTT Binding](https://github.com/openhab/openhab/wiki/MQTT-Binding). For MQTT details for vESPrino see [MQTT-Configuration](MQTT-Configuration).
 Some example MQTT Message definitions:
 
     topic/temp:%TEMP%
